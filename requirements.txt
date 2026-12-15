@@ -1,0 +1,6 @@
+# Versions the tests were run with, on Python 3.11.
+numpy==1.24.3
+pandas==2.0.3
+scipy==1.11.1
+python-dateutil==2.8.2
+pytest==7.4.0
